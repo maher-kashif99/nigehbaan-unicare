@@ -957,7 +957,9 @@
       const userBtn = event.target.closest('[data-user-action]');
       if (userBtn) handleUserAction(userBtn.dataset.userAction, userBtn.dataset.id);
     });
-    $('#logoutBtn').addEventListener('click', () => { endSession(true); toast('Signed out', 'You have been signed out safely.'); });
+    const signOut = () => { endSession(true); toast('Signed out', 'You have been signed out safely.'); };
+    $('#logoutBtn').addEventListener('click', signOut);
+    $('#logoutTopBtn').addEventListener('click', signOut);
     $('#homeBtn').addEventListener('click', showLandingKeepingSession);
     $('#sidebarBrand').addEventListener('click', event => { event.preventDefault(); currentView = 'overview'; renderView(); });
     $('#notificationBtn').addEventListener('click', () => { currentView = 'notifications'; renderView(); });
