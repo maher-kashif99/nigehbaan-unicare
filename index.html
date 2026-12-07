@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nigehbaan UniCare — University Maintenance Complaint System</title>
+  <meta name="description" content="Report, assign, track and resolve campus maintenance complaints at Barani Institute of Sciences, Sahiwal Campus.">
+  <meta property="og:title" content="Nigehbaan UniCare">
+  <meta property="og:description" content="A smarter way to report and resolve campus maintenance issues.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/campus-evening.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5 88 18v28c0 25-16 42-38 49C28 88 12 71 12 46V18z' fill='%23111111'/%3E%3Cpath d='M32 51l12 12 24-28' fill='none' stroke='%23ff5a00' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="landingView">
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg py-3" aria-label="Main navigation">
+        <div class="container-xxl px-3 px-lg-4">
+          <a class="brand" href="#top" aria-label="Nigehbaan UniCare home">
+            <span class="brand-mark"><i class="bi bi-shield-check"></i></span>
+            <span><strong>Nigehbaan</strong><small>UniCare</small></span>
+          </a>
+          <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav mx-auto gap-lg-4">
+              <li class="nav-item"><a class="nav-link active" href="#top">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+              <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+              <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
+              <li class="nav-item"><a class="nav-link" href="#campus">Campus</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+            <button class="btn btn-dark rounded-pill px-4 py-2 fw-bold" id="landingAuthBtn" data-open-auth="student">Sign In <i class="bi bi-arrow-up-right ms-1"></i></button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section">
+        <div class="container-xxl px-3 px-lg-4">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6 position-relative z-2">
+              <p class="eyebrow"><span></span> Barani Institute of Sciences · Sahiwal Campus</p>
+              <h1 class="hero-title">REPORT.<br>TRACK.<br><em>RESOLVE.</em></h1>
+              <p class="hero-copy">Nigehbaan UniCare turns scattered maintenance requests into one clear, accountable workflow for students, administrators and maintenance teams.</p>
+              <div class="d-flex flex-wrap align-items-center gap-3 mt-4">
+                <button class="btn btn-orange rounded-pill px-4 py-3 fw-bold" data-open-auth="student">Report a Problem <i class="bi bi-arrow-right ms-2"></i></button>
+                <button class="btn btn-link-dark" data-open-auth="student"><span class="play-dot"><i class="bi bi-search"></i></span> Track Complaint</button>
+              </div>
+              <div class="hero-meta">
+                <div><strong>3</strong><span>User roles</span></div>
+                <div><strong>5</strong><span>Core categories</span></div>
+                <div><strong>6</strong><span>Clear statuses</span></div>
+                <div><strong>1</strong><span>Reference number</span></div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="hero-visual">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <img src="assets/images/campus-evening.jpg" alt="Evening view of Barani Institute of Sciences Sahiwal Campus courtyard" class="hero-image">
+                <div class="floating-card floating-card-top">
+                  <span class="floating-icon"><i class="bi bi-lightning-charge-fill"></i></span>
+                  <div><strong>Electrical</strong><small>Assigned to department</small></div>
+                  <span class="status-dot"></span>
+                </div>
+                <div class="floating-card floating-card-bottom">
+                  <span class="floating-icon dark"><i class="bi bi-check2"></i></span>
+                  <div><strong>UC-2026-000128</strong><small>Resolved with staff remarks</small></div>
+                </div>
+                <div class="hero-index">01 <span>/ 03</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="about">
+        <div class="container-xxl px-3 px-lg-4">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <div class="about-image-wrap">
+                <img src="assets/images/campus-lawn.jpg" alt="Campus lawn and Barani Institute of Sciences display" loading="lazy">
+                <span class="image-chip"><i class="bi bi-geo-alt-fill"></i> Jail Road, Sahiwal</span>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <p class="eyebrow"><span></span> About UniCare</p>
+              <h2 class="section-title">One system for every campus issue that needs <em>attention.</em></h2>
+              <p class="section-copy">A broken fan, damaged chair, faulty projector or leaking tap should not disappear into informal messages. UniCare records the issue with its photo, exact location and category, then keeps everyone updated until the work is complete.</p>
+              <div class="row g-3 mt-2">
+                <div class="col-sm-4"><div class="mini-stat"><strong>Photo</strong><span>Visual evidence</span></div></div>
+                <div class="col-sm-4"><div class="mini-stat"><strong>Location</strong><span>Building &amp; room</span></div></div>
+                <div class="col-sm-4"><div class="mini-stat"><strong>Timeline</strong><span>Every status step</span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad pt-0" id="services">
+        <div class="container-xxl px-3 px-lg-4">
+          <div class="row g-4 align-items-end mb-4">
+            <div class="col-lg-7">
+              <p class="eyebrow"><span></span> Maintenance services</p>
+              <h2 class="section-title mb-0">From complaint to completion — <em>we track it all.</em></h2>
+            </div>
+            <div class="col-lg-5 text-lg-end">
+              <button class="btn btn-outline-dark rounded-pill px-4 py-2 fw-bold" data-open-auth="student">Start a Complaint <i class="bi bi-arrow-right ms-1"></i></button>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-xl-3">
+              <article class="service-card">
+                <span class="service-icon"><i class="bi bi-lightning-charge"></i></span>
+                <h3>Electrical</h3><p>Fans, lights, switches, wiring and power issues.</p>
+                <span class="service-arrow"><i class="bi bi-arrow-up-right"></i></span>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="service-card service-card-dark">
+                <span class="service-icon"><i class="bi bi-pc-display"></i></span>
+                <h3>Computer &amp; IT</h3><p>Lab systems, network points and IT equipment.</p>
+                <span class="service-arrow"><i class="bi bi-arrow-up-right"></i></span>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="service-card">
+                <span class="service-icon"><i class="bi bi-projector"></i></span>
+                <h3>Projector &amp; AV</h3><p>Projectors, screens, speakers and classroom media.</p>
+                <span class="service-arrow"><i class="bi bi-arrow-up-right"></i></span>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-3">
+              <article class="service-card service-card-image">
+                <img src="assets/images/campus-students.jpg" alt="Students outside a Barani Institute campus building" loading="lazy">
+                <div><h3>Furniture &amp; Water</h3><p>Desks, chairs, taps, coolers and plumbing.</p></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad process-section" id="process">
+        <div class="container-xxl px-3 px-lg-4">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5">
+              <div class="process-visual" aria-hidden="true">
+                <div class="ring-shape"></div>
+                <div class="process-badge"><i class="bi bi-shield-check"></i><span>Every complaint<br>accounted for</span></div>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <p class="eyebrow"><span></span> Our process</p>
+              <h2 class="section-title">A simple process.<br>A big <em>impact.</em></h2>
+              <div class="process-list">
+                <div><span>01</span><div><h3>Submit</h3><p>Student adds category, building, room, description and a photo.</p></div></div>
+                <div><span>02</span><div><h3>Assign</h3><p>Administrator verifies the complaint and assigns the right department.</p></div></div>
+                <div><span>03</span><div><h3>Resolve</h3><p>Maintenance staff updates progress, adds remarks and closes the work.</p></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad pt-0" id="campus">
+        <div class="container-xxl px-3 px-lg-4">
+          <p class="eyebrow"><span></span> Sahiwal campus</p>
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+            <h2 class="section-title mb-0">Built for the campus<br>you <em>study in.</em></h2>
+            <p class="campus-note">PMAS Arid Agriculture University campus managed by Barani Institute of Sciences.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-7"><figure class="gallery-card gallery-large"><img src="assets/images/campus-evening.jpg" alt="Sahiwal campus courtyard in the evening" loading="lazy"><figcaption>Campus courtyard</figcaption></figure></div>
+            <div class="col-md-5"><figure class="gallery-card"><img src="assets/images/campus-students.jpg" alt="Students at Barani Institute campus" loading="lazy"><figcaption>Student life</figcaption></figure></div>
+            <div class="col-12"><figure class="gallery-card gallery-wide"><img src="assets/images/campus-lawn.jpg" alt="Barani Institute of Sciences campus lawn" loading="lazy"><figcaption>Barani Institute of Sciences, Sahiwal</figcaption></figure></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-xxl px-3 px-lg-4 pb-5" id="contact">
+        <div class="cta-band">
+          <div>
+            <h2>See a problem? Report it before it gets <em>bigger.</em></h2>
+            <p>520 B-7 Jail Road, Sahiwal · 0335 111 8383</p>
+          </div>
+          <button class="btn btn-orange rounded-pill px-4 py-3 fw-bold" data-open-auth="student">Report Now <i class="bi bi-arrow-right ms-2"></i></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container-xxl px-3 px-lg-4">
+        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-4">
+          <a class="brand" href="#top"><span class="brand-mark"><i class="bi bi-shield-check"></i></span><span><strong>Nigehbaan</strong><small>UniCare</small></span></a>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#campus">Campus</a><a href="#contact">Contact</a>
+          </nav>
+          <p class="mb-0">Barani Institute of Sciences · Sahiwal Campus</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <section id="appView" class="app-shell d-none" aria-label="UniCare dashboard">
+    <aside class="app-sidebar">
+      <a class="brand brand-light" href="#" id="sidebarBrand"><span class="brand-mark"><i class="bi bi-shield-check"></i></span><span><strong>Nigehbaan</strong><small>UniCare</small></span></a>
+      <div class="sidebar-user" id="sidebarUser"></div>
+      <nav id="sidebarNav" class="sidebar-nav" aria-label="Dashboard navigation"></nav>
+      <button class="btn btn-outline-light rounded-pill w-100 mt-auto" id="logoutBtn"><i class="bi bi-box-arrow-left me-2"></i>Sign Out</button>
+    </aside>
+    <div class="app-main">
+      <header class="app-topbar">
+        <div>
+          <p class="topbar-kicker" id="topbarKicker">Dashboard</p>
+          <h1 id="topbarTitle">Overview</h1>
+        </div>
+        <div class="d-flex align-items-center gap-2">
+          <button class="icon-btn position-relative" id="notificationBtn" aria-label="Notifications">
+            <i class="bi bi-bell"></i><span class="notification-count d-none" id="notificationCount">0</span>
+          </button>
+          <button class="btn btn-dark rounded-pill px-3" id="homeBtn"><i class="bi bi-house me-1"></i><span class="d-none d-sm-inline">Website</span></button>
+        </div>
+      </header>
+      <div id="appContent" class="app-content"></div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile dashboard navigation"></nav>
+  </section>
+
+  <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content auth-modal">
+        <div class="row g-0">
+          <div class="col-md-5 auth-side">
+            <span class="brand-mark large"><i class="bi bi-shield-check"></i></span>
+            <h2>Your campus.<br>Your voice.</h2>
+            <p>Choose the role that matches your account. Each role opens its own secure dashboard.</p>
+            <ul>
+              <li><strong>Student</strong><span>Submit and track complaints</span></li>
+              <li><strong>Administrator</strong><span>Assign and monitor work</span></li>
+              <li><strong>Maintenance</strong><span>Update assigned tasks</span></li>
+            </ul>
+          </div>
+          <div class="col-md-7">
+            <div class="modal-body p-4 p-lg-5">
+              <button type="button" class="btn-close float-end" data-bs-dismiss="modal" aria-label="Close"></button>
+              <div class="role-toggle" role="tablist" aria-label="Choose login role">
+                <button type="button" class="role-btn active" data-role="student">Student</button>
+                <button type="button" class="role-btn" data-role="admin">Admin</button>
+                <button type="button" class="role-btn" data-role="staff">Staff</button>
+              </div>
+              <h2 class="auth-title" id="authTitle">Student Login</h2>
+              <p class="text-secondary" id="authSubtitle">Sign in to report and track your maintenance complaints.</p>
+              <form id="loginForm" novalidate>
+                <div class="mb-3">
+                  <label class="form-label fw-bold" for="loginEmail">Email address</label>
+                  <input class="form-control form-control-lg" id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-bold" for="loginPassword">Password</label>
+                  <input class="form-control form-control-lg" id="loginPassword" type="password" autocomplete="current-password" placeholder="Your password" required>
+                </div>
+                <p class="form-message" id="loginMessage" role="alert"></p>
+                <button class="btn btn-orange btn-lg rounded-pill w-100 fw-bold" id="loginSubmit" type="submit">Login as Student</button>
+              </form>
+              <div class="demo-row">
+                <span>Project demo:</span>
+                <button type="button" data-demo="student">Student</button>
+                <button type="button" data-demo="admin">Admin</button>
+                <button type="button" data-demo="staff">Staff</button>
+              </div>
+              <div id="registerBox" class="register-box">
+                <p class="mb-2" id="registerPrompt">New student?</p>
+                <button class="btn btn-outline-dark rounded-pill w-100 fw-bold" id="registerToggle" type="button" data-bs-toggle="collapse" data-bs-target="#registerCollapse" aria-expanded="false">Create Student Account</button>
+                <div class="collapse mt-3" id="registerCollapse">
+                  <form id="registerForm" novalidate>
+                    <div class="row g-2">
+                      <div class="col-12"><label class="form-label fw-bold" for="regName">Full name</label><input class="form-control" id="regName" autocomplete="name" required></div>
+                      <div class="col-md-6"><label class="form-label fw-bold" for="regEmail">Email</label><input class="form-control" id="regEmail" type="email" autocomplete="email" required></div>
+                      <div class="col-md-6"><label class="form-label fw-bold" for="regPassword">Password</label><input class="form-control" id="regPassword" type="password" autocomplete="new-password" minlength="6" required></div>
+                      <div class="col-md-6 student-field"><label class="form-label fw-bold" for="regNumber">Registration no.</label><input class="form-control" id="regNumber" placeholder="Optional"></div>
+                      <div class="col-md-6 student-field"><label class="form-label fw-bold" for="regProgram">Program</label><input class="form-control" id="regProgram" placeholder="e.g. BS Software Engineering"></div>
+                      <div class="col-md-6 staff-field d-none"><label class="form-label fw-bold" for="regDepartment">Department</label><select class="form-select" id="regDepartment"></select></div>
+                      <div class="col-md-6 staff-field d-none"><label class="form-label fw-bold" for="regDuty">Duty / responsibility</label><input class="form-control" id="regDuty" placeholder="e.g. Electrical maintenance lead"></div>
+                      <div class="col-12 admin-field d-none"><label class="form-label fw-bold" for="regAdminDuty">Management responsibility</label><input class="form-control" id="regAdminDuty" placeholder="e.g. Complaints manager"></div>
+                    </div>
+                    <p class="small text-secondary mt-2 mb-0 d-none" id="approvalNote">Staff and administrator accounts remain pending until an existing administrator approves them.</p>
+                    <p class="form-message mt-2" id="registerMessage" role="alert"></p>
+                    <button class="btn btn-dark rounded-pill w-100 fw-bold" id="registerSubmit" type="submit">Register &amp; Continue</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="complaintModal" tabindex="-1" aria-labelledby="complaintModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl modal-dialog-scrollable">
+      <div class="modal-content detail-modal">
+        <div class="modal-header border-0 pb-0">
+          <div><p class="eyebrow mb-1"><span></span> Complaint details</p><h2 class="modal-title fs-3 fw-black" id="complaintModalTitle">Complaint</h2></div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="complaintModalBody"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/firebase-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
